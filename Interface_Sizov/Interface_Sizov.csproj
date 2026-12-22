@@ -63,6 +63,8 @@
     <Compile Include="Models\Messages.cs" />
     <Compile Include="Interfaces\IUsers.cs" />
     <Compile Include="Interfaces\IMessages.cs" />
+    <Compile Include="Classes\UsersContext.cs" />
+    <Compile Include="Classes\MessagesContext.cs" />
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
