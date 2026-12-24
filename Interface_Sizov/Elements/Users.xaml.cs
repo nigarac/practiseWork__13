@@ -9,9 +9,20 @@ namespace Interface_Sizov.Elements
         {
             InitializeComponent();
         }
+        public Models.Users ThisUser;
+
+        public Users(Models.Users User)
+        {
+            InitializeComponent();
+            // Запоминаем пользователя
+            ThisUser = User;
+            // Отображаем его данные
+            FIO.Text = User.FIO;
+        }
 
         private void SelectUser(object sender, MouseButtonEventArgs e)
         {
+            MainWindow.mainWindow.SelectUser(ThisUser);
         }
     }
 }
