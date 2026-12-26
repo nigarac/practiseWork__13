@@ -1,17 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
+﻿using System.Windows.Controls;
 using Interface_Sizov.Classes;
 
 namespace Interface_Sizov.Elements
@@ -38,7 +25,17 @@ namespace Interface_Sizov.Elements
         /// <summary>
         /// Метод удаления сообщения
         /// </summary>
-        private void DeleteMessage(object sender, System.Windows.Input.MouseButtonEventArgs e)
+
+
+        private void change(object sender, System.Windows.RoutedEventArgs e)
+        {
+            MainWindow.mainWindow.Message.Text = ThisMessage.Message;
+
+            ThisMessage.Delete();
+            MainWindow.mainWindow.parentMessage.Children.Remove(this);
+        }
+
+        private void DeleteMessage(object sender, System.Windows.RoutedEventArgs e)
         {
             // Вызываем метод удаления в реализующем классе
             ThisMessage.Delete();
